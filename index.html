@@ -7,18 +7,18 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <nav class="menu">
+    <div role="navigation" class="menu">
         <a href="#reputation">Reputation</a>
         <a href="#travel">Travel</a>
         <a href="#about">About us</a>
-    </nav>
+    </div>
 
-    <section class="reputation" id="reputation">
+    <div class="reputation" id="reputation">
         <h1>A Trusted Reputation Built Over Time</h1>
         <p>Experience that makes a difference.</p>
 
         <div class="reputation-grid">
-            <img class="team" src="./team.jpg" alt="Colleagues at work">
+            <div class="team"><img src="./team.jpg" alt="Colleagues at work"></div>
 
             <div class="number-card">
                 <strong>10k</strong>
@@ -26,20 +26,20 @@
             </div>
 
             <img src="./architect.jpg" alt="Architect at work">
-            <img class="builder" src="./builder.jpg" alt="Builder at a construction site">
+            <div class="builder"><img src="./builder.jpg" alt="Builder at a construction site"></div>
 
             <div class="number-card years">
                 <strong>40+</strong>
                 <p>Years Established</p>
             </div>
 
-            <img class="manager" src="./manager.jpg" alt="Project manager at his desk">
+            <div class="manager"><img src="./manager.jpg" alt="Project manager at his desk"></div>
         </div>
 
-        <p class="credit">Images from Freepik</p>
-    </section>
+        <div class="credit">Images from Freepik</div>
+    </div>
 
-    <section class="travel" id="travel">
+    <div class="travel" id="travel">
         <h2>Speak to our expert<br>at <a href="tel:+18004536744">1-800-453-6744</a></h2>
 
         <div class="travel-grid">
@@ -74,11 +74,11 @@
             </div>
         </div>
 
-        <p class="credit">Images from Freepik</p>
-    </section>
+        <div class="credit">Images from Freepik</div>
+    </div>
 
-    <section class="about" id="about" aria-label="About us">
-        <article class="about-row">
+    <div class="about" id="about" aria-label="About us">
+        <div role="article" class="about-row">
             <img src="./pexels-photo-3914752.jpg" alt="">
             <div class="about-card">
                 <h3>About Us</h3>
@@ -88,9 +88,9 @@
                     <p>We help keep homes clean with regular visits and one-time deep cleaning.</p>
                 </details>
             </div>
-        </article>
+        </div>
 
-        <article class="about-row about-row-left">
+        <div role="article" class="about-row about-row-left">
             <img src="./pexels-mohamed-abdelsadig-3196486.jpg" alt="">
             <div class="about-card">
                 <h3>What We Do</h3>
@@ -100,9 +100,9 @@
                     <p>You can book a one-time visit or arrange regular cleaning.</p>
                 </details>
             </div>
-        </article>
+        </div>
 
-        <article class="about-row">
+        <div role="article" class="about-row">
             <img src="./pexels-harry-shum-12694483.jpg" alt="">
             <div class="about-card">
                 <h3>Who We Are</h3>
@@ -112,7 +112,7 @@
                     <p>We agree on what needs cleaning before each visit.</p>
                 </details>
             </div>
-        </article>
-    </section>
+        </div>
+    </div>
 </body>
 </html>
