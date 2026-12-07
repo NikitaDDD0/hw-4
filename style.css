@@ -22,14 +22,7 @@ body {
 h1,
 h2 {
     margin: 0 0 16px;
-    font-size: 27px;
-}
-
-@media (min-width: 601px) {
-    h1,
-    h2 {
-        font-size: 36px;
-    }
+    font-size: 36px;
 }
 
 .credit {
@@ -215,39 +208,4 @@ h2 {
     padding: 8px 16px;
     border-radius: 20px;
     cursor: pointer;
-}
-
-@media (max-width: 600px) {
-    .reputation-grid,
-    .travel-grid {
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: none;
-        grid-auto-rows: 125px;
-    }
-
-    .number-card strong {
-        font-size: 32px;
-    }
-
-    .place p {
-        font-size: 17px;
-    }
-
-    .about-row {
-        grid-template-columns: 78px minmax(0, 1fr);
-        gap: 12px;
-    }
-
-    .about-row-left {
-        grid-template-columns: minmax(0, 1fr) 78px;
-    }
-
-    .about-row img {
-        width: 78px;
-        height: 78px;
-    }
-
-    .about-card {
-        padding: 15px;
-    }
 }
